@@ -351,13 +351,13 @@ public class MainStatsLoader
       {
         return 3;
       }
-      if (below1)
-      {
-        return 2;
-      }
       if (isRegenStat(propertyID))
       {
         return 3; 
+      }
+      if (below1)
+      {
+        return 2;
       }
     }
     else
