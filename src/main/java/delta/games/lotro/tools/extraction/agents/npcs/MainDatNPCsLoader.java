@@ -96,7 +96,7 @@ public class MainDatNPCsLoader
     if (data!=null)
     {
       int classDefIndex=BufferUtils.getDoubleWordAt(data,4);
-      return (classDefIndex==WStateClass.NPC);
+      return ((classDefIndex==WStateClass.NPC) || (classDefIndex==5785));
     }
     return false;
   }
